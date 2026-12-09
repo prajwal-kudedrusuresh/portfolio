@@ -3,8 +3,8 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Prajwal Kuderu Suresh | Cyber Security Analyst – SOC Detection &amp; Vulnerability Management</title>
-    <meta name="description" content="Cyber security analyst with 4+ years of experience in vulnerability assessment, cloud and server auditing, intrusion detection and SOC detection engineering (Splunk, Sysmon, MITRE ATT&amp;CK, ISO/IEC 27005)." />
+    <title>Prajwal Kuderu Suresh | Cyber Security Analyst (SOC)</title>
+    <meta name="description" content="Cyber Security Analyst with 2 years of full-time SOC experience (L1 to L2) in alert triage, investigation and detection tuning across Splunk, Microsoft Sentinel, QRadar and CrowdStrike EDR, mapped to MITRE ATT&amp;CK." />
     <link rel="stylesheet" href="style.css" />
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet' />
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,18 +39,18 @@
             <div class="terminal-body">
                 <p class="term-line"><span class="prompt">prajwal@soc</span><span class="path">:~$</span> whoami</p>
                 <p class="term-out">Prajwal Kuderu Suresh</p>
-                <p class="term-out">Cyber Security Analyst · 4+ years' experience</p>
+                <p class="term-out">Cyber Security Analyst (SOC) · 2 years' full-time SOC experience</p>
                 <p class="term-out term-muted">Milton Keynes, UK · MSc Cyber Security, University of Hertfordshire (Dec 2026)</p>
 
                 <p class="term-line"><span class="prompt">prajwal@soc</span><span class="path">:~$</span> cat status.log</p>
                 <p class="term-out"><span class="badge badge-green">STATUS: OPEN</span> SOC Analyst · Security Operations · GRC roles, UK</p>
 
                 <p class="term-line"><span class="prompt">prajwal@soc</span><span class="path">:~$</span> cat profile.txt</p>
-                <p class="term-out term-body">I find what attackers would use and what defenders would miss.
-                    Hands-on experience in vulnerability assessment, cloud and server auditing,
-                    intrusion detection and SOC detection engineering: Splunk and Sysmon
-                    detections mapped to MITRE ATT&CK, Snort/Suricata rule writing, and
-                    ISO/IEC 27005 risk assessment.</p>
+                <p class="term-out term-body">I turn noisy alerts into real detections.
+                    2 years of full-time SOC experience (L1 to L2): alert triage, investigation and
+                    containment across Splunk, QRadar, Microsoft Sentinel and CrowdStrike EDR, with
+                    KQL analytics rules and investigations mapped to MITRE ATT&CK. Home SOC lab with
+                    Sysmon feeding Splunk for detection engineering.</p>
 
                 <p class="term-line"><span class="prompt">prajwal@soc</span><span class="path">:~$</span> <span class="cursor-blink">█</span></p>
             </div>
@@ -79,14 +79,24 @@
         <div class="timeline-items">
             <div class="timeline-item">
                 <div class="timeline-dot"></div>
-                <div class="timeline-date">Sep 2023 – Aug 2025</div>
+                <div class="timeline-date">Sep 2024 – Aug 2025</div>
                 <div class="timeline-content">
-                    <h3>Cyber Security Analyst</h3>
-                    <p>EnactOn Technologies Pvt. Ltd., Surat, India · Full-time, hybrid<br />
-                        Graduate Cyber Security Analyst Sep 2023 – Aug 2024; Cyber Security Analyst Sep 2024 – Aug 2025<br />
-                        • Cloud and server audit: audited 19 GCP servers by cross-checking Lynis, an nmap full-TCP scan and the firewall export; identified SSH/RDP open to 0.0.0.0/0, publicly exposed databases and admin dashboards, and delivered a per-server gaps report and firewall action list.<br />
-                        • Patching and migration: remediated end-of-life PHP 7.4 on Ubuntu 20.04 servers (temporary mitigation, then Ubuntu Pro ESM) and prepared a DigitalOcean-to-Hetzner migration with verified table counts and a one-DNS-change rollback.<br />
-                        • AI security: red-teamed an LLM feature with Promptfoo (prompt injection, hallucination) and reported where it fails.</p>
+                    <h3>Cyber Security Analyst (SOC L2)</h3>
+                    <p>EnactOn Technologies Pvt. Ltd., India · Full-time, hybrid<br />
+                        • Correlated identity sign-in, endpoint and network telemetry in Microsoft Sentinel and Splunk to confirm phishing (T1566), brute-force (T1110) and valid-account abuse (T1078) true positives, giving senior analysts evidence-backed cases.<br />
+                        • Developed and tuned Sentinel KQL analytics rules mapped to MITRE ATT&amp;CK (for example T1110 and T1059), excluding known-benign patterns to reduce recurring false positives.<br />
+                        • Led containment of confirmed incidents with CrowdStrike EDR (host isolation, process and hash review), wrote the incident reports and maintained phishing triage guidance for L1 analysts.</p>
+                </div>
+            </div>
+            <div class="timeline-item">
+                <div class="timeline-dot"></div>
+                <div class="timeline-date">Sep 2023 – Aug 2024</div>
+                <div class="timeline-content">
+                    <h3>Graduate Cyber Security Analyst (SOC L1)</h3>
+                    <p>EnactOn Technologies Pvt. Ltd., India<br />
+                        • Triaged phishing, brute-force (Windows Event ID 4625), malware and anomalous authentication (Event ID 4624) alerts across client environments in Splunk and QRadar, validating each against Windows, firewall and endpoint logs before escalating with evidence.<br />
+                        • Automated IOC enrichment (IPs, domains and file hashes) in Python using the VirusTotal and AbuseIPDB APIs, speeding up triage and adding context to escalations.<br />
+                        • Maintained investigation notes and shift handovers.</p>
                 </div>
             </div>
             <div class="timeline-item">
@@ -94,10 +104,9 @@
                 <div class="timeline-date">Dec 2020 – Aug 2023</div>
                 <div class="timeline-content">
                     <h3>Cyber Security Analyst Intern</h3>
-                    <p>EnactOn Technologies Pvt. Ltd., Surat, India · Part-time, remote<br />
-                        • Vulnerability assessment and reporting: ran SCA, SAST, DAST and manual validation (Trivy, Semgrep, Gitleaks, OWASP ZAP) across six repositories and a client SaaS platform; confirmed 13 findings, reduced 234 dependency findings to the 16 reachable in production, and disproved two High scanner alerts by hand. Reports stated scope and untested areas, with fixes ranked P0–P2.<br />
-                        • Secrets and CI/CD: found an exposed Google API key and advised rotation and restriction; built a GitHub Actions security pipeline (Gitleaks, Semgrep, Trivy, lint, type check, build) with Gitleaks blocking merges.<br />
-                        • Intrusion detection: wrote and tested custom Snort/Suricata rules (SSH brute force, SQL injection, directory traversal, ICMP flood, scanner headers) and defined a tuning approach after identifying alert volume as the main operational risk.</p>
+                    <p>EnactOn Technologies Pvt. Ltd., India · Part-time, remote, alongside BCA<br />
+                        • Supported Nessus vulnerability scans and reviewed Windows event logs and firewall events for suspicious activity, recording CVSS-scored findings with remediation recommendations.<br />
+                        • Assisted phishing and malware investigations through IOC checks and evidence collection, and updated incident reports as cases progressed.</p>
                 </div>
             </div>
         </div>
@@ -192,32 +201,32 @@
         <h2 class="heading">Skills</h2>
         <div class="skills-grid">
             <div class="skill-card">
-                <h4>SIEM & Monitoring</h4>
-                <p>Splunk (SPL, alerts), Sysmon, Elastic Stack (Discover, Visualize, Dashboard, KQL, Lens)</p>
+                <h4>SIEM &amp; Monitoring</h4>
+                <p>Splunk (SPL, dashboards, scheduled alerts), Microsoft Sentinel (KQL), QRadar, Elastic Stack, Sysmon, log analysis</p>
             </div>
             <div class="skill-card">
-                <h4>SOC Tooling</h4>
-                <p>EDR, SOAR, SIEM, MITRE ATT&CK framework, alert triage, incident response, threat intelligence, vulnerability management</p>
+                <h4>Investigation &amp; IR</h4>
+                <p>Alert triage, phishing and malware investigation, evidence gathering, incident reporting, containment, CrowdStrike EDR, MITRE ATT&amp;CK, threat intelligence, IOC enrichment</p>
             </div>
             <div class="skill-card">
-                <h4>Risk & Governance</h4>
-                <p>ISO/IEC 27005:2022, GRC, risk assessment and risk registers, security policy development</p>
+                <h4>Vulnerability Management</h4>
+                <p>Nessus, CVSS scoring, remediation tracking, Burp Suite, OWASP ZAP</p>
             </div>
             <div class="skill-card">
-                <h4>Application & Infrastructure Security</h4>
-                <p>Trivy, Semgrep, Gitleaks, OWASP ZAP, Burp Suite, nmap, Lynis, Snort, Suricata, Promptfoo, GitHub Actions, GCP firewall review</p>
+                <h4>Network &amp; Systems</h4>
+                <p>Wireshark, nmap, Snort, Suricata, Linux (Kali, Ubuntu), Windows, TCP/IP, DNS</p>
             </div>
             <div class="skill-card">
-                <h4>Programming & Scripting</h4>
-                <p>Python, SQL, Bash</p>
+                <h4>Identity &amp; Access</h4>
+                <p>IAM, MFA, RBAC, least privilege, Microsoft Entra ID</p>
             </div>
             <div class="skill-card">
-                <h4>Machine Learning</h4>
-                <p>Random Forest, feed-forward DNN (scikit-learn, TensorFlow/Keras), applied to ransomware detection</p>
+                <h4>Risk &amp; Compliance</h4>
+                <p>ISO/IEC 27005:2022, ISO/IEC 27001 (working knowledge), UK GDPR, risk registers</p>
             </div>
             <div class="skill-card">
-                <h4>Platforms & Tools</h4>
-                <p>Kali Linux, Wireshark (PCAP analysis)</p>
+                <h4>Scripting &amp; Data</h4>
+                <p>Python, Bash, SQL, KQL, SPL, Power BI</p>
             </div>
         </div>
     </section>
